@@ -70,7 +70,7 @@ The dataset (sourced from Kaggle) contains match-wise innings data with the foll
 
 ---
 
-## 🎨 Dashboard Design
+##  Dashboard Design
 - Clean and minimal layout for professional presentation  
 - India-themed color palette  
 - Visual hierarchy using KPIs, trends, and detailed analysis  
@@ -86,4 +86,3 @@ Aspiring Data Analyst | Power BI | Data Visualization | Analytics
 
 ---
 
-## 📌 Future Enhancements
